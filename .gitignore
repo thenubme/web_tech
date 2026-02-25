@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Production builds
+build/
+dist/
+dist-ssr/
+
+# Environment variables — NEVER commit these
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test.local
+.env.production
+.env.production.local
+*.local
+
+# Firebase service account / admin SDK keys
+*-service-account*.json
+firebase-adminsdk*.json
+serviceAccountKey.json
+
+# Firebase config docs with credentials
+Production Documents/firebaseconfig.md
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# OS files
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Coverage
+coverage/
+
+# Misc
+*.pem
